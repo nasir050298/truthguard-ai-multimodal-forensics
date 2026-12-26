@@ -50,7 +50,6 @@ backend/uploads/
 backend/data/
 backend/logs/
 uploads/
-data/
 logs/
 
 # =========================
@@ -136,3 +135,5 @@ reports.json
 # System files
 # =========================
 desktop.ini
+# Extracted video frames
+extracted_frames/

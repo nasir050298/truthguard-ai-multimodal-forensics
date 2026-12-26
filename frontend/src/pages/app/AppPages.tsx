@@ -152,7 +152,7 @@ export function ModelLab() {
 
             <div className="mt-5 grid gap-3 sm:grid-cols-3">
               <StatCard label="Module" value={model.module.toString().toUpperCase()} />
-              <StatCard label="Accuracy" value={`${model.accuracy}%`} tone="green" />
+              <StatCard label="Accuracy" value={model.accuracy ? `${model.accuracy}%` : "Not tested"} tone="green" />
               <StatCard label="Latency" value={model.latency} tone="violet" />
             </div>
 
